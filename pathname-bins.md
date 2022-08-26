@@ -16,7 +16,6 @@ pathname bins have essential path information, and a pointer to the record infor
 |5289|pathname hash|-5770584324254400000|
 |5290|Status|1|
 |5291|Pathname length|43|
-|+1| address to next block of pathname bins|5555|
 |5291|Pathname size (int 8)|6|
 |5292|Info address|66686|
 |5293|Data type|100|
@@ -26,3 +25,4 @@ pathname bins have essential path information, and a pointer to the record infor
 |5295|Date Last value|(-4017)   Dec 31, 1888|
 |5296|Pathname|//SACRAMENTO/PRECIP-INC/01Jan1888/1Day/OBS/     |
 |5302|pathname hash|0|
+|+1| address to next block of pathname bins|5555|
